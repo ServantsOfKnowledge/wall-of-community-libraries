@@ -1,1 +1,38 @@
-{}
+{
+"bookworm-goa": {
+"from": "https://i0.wp.com/www.bookwormgoa.in/wp-content/uploads/2025/08/20_Years-512.png?fit=180%2C180&ssl=1",
+"src": "assets/logos/bookworm-goa.jpg"
+},
+"bsk": {
+"from": "https://bskbd.org/assets/img/favicon.ico",
+"src": "assets/logos/bsk.ico"
+},
+"hippocampus": {
+"from": "https://www.hippocampus.in/assets/img/hippocampus.png",
+"src": "assets/logos/hippocampus.png"
+},
+"iyl": {
+"from": "https://www.ijb.de/fileadmin/favicons/apple-touch-icon.png",
+"src": "assets/logos/iyl.png"
+},
+"lfl": {
+"from": "https://littlefreelibrary.org/wp-content/uploads/2023/04/cropped-LFL_RGB_Icon_Blue@1x-180x180.png",
+"src": "assets/logos/lfl.png"
+},
+"streetbooks": {
+"from": "https://images.squarespace-cdn.com/content/v1/55634e37e4b0658666cad787/1432574783324-37GLKH3I11CL69A4VTBD/favicon.ico?format=100w",
+"src": "assets/logos/streetbooks.png"
+},
+"tcl-tokyo": {
+"from": "https://www.tcl.or.jp/wp/wp-content/uploads/2017/08/cropped-favicon-3-180x180.png",
+"src": "assets/logos/tcl-tokyo.png"
+},
+"tclp": {
+"from": "https://i0.wp.com/www.thecommunitylibraryproject.org/wp-content/uploads/2024/04/cropped-LOGO-TCLP-YELLOW.jpg?fit=180%2C180&ssl=1",
+"src": "assets/logos/tclp.jpg"
+},
+"toybank": {
+"from": "https://toybank.in/wp-content/themes/dharampura/images/favicon.ico",
+"src": "assets/logos/toybank.ico"
+}
+}
