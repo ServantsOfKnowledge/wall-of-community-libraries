@@ -138,6 +138,7 @@ def main(wall, out):
     onmap = {r[4] for r in world} | {a['wikidata'] for a in hand if a.get('wikidata')}
     elements, skipped = fetch(cfg['filter'])
     rows = scout(elements, known, onmap, cfg)
+    before = []
     try:  # boxes Overpass did not answer this week keep last week's finds; a sharp drop (a half-answered query) keeps them all
         before = json.load(open(out))[wall]
         ids = {r[4] for r in rows}
@@ -145,7 +146,7 @@ def main(wall, out):
     except (OSError, KeyError, ValueError):
         pass
     print(len(elements), 'OSM elements,', len(rows), 'new,', len(skipped), 'boxes skipped', skipped, file=sys.stderr)
-    assert len(rows) >= cfg['min'], f'only {len(rows)} new OSM places: refusing to overwrite'
+    assert len(rows) >= cfg['min'] or not before, f'only {len(rows)} new OSM places: refusing to overwrite'  # a first run keeps what it got; skipped boxes are asked again next week
     json.dump({'source': 'OpenStreetMap contributors (ODbL)', 'link': 'https://www.openstreetmap.org/copyright', 'retrieved': date.today().isoformat(), 'count': len(rows), 'skipped': skipped,
                'fields': ['name', 'lat', 'lon', 'country', 'wikidata', 'kind', 'city', 'state', 'image', 'url'], wall: sorted(rows)},
               open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
